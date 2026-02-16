@@ -1,11 +1,11 @@
 {
-  "name": "nano-banana-mcp",
-  "version": "1.0.3",
+  "name": "nano-banana-pro-mcp",
+  "version": "1.0.4",
   "description": "MCP server for Google's Gemini 3 Pro Image generation API with cross-platform support and one-line Claude Code install",
   "main": "dist/index.js",
   "type": "module",
   "bin": {
-    "nano-banana-mcp": "./dist/index.js",
+    "nano-banana-pro-mcp": "./dist/index.js",
     "nano-banana-install": "./dist/install-claude.js"
   },
   "files": [

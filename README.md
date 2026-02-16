@@ -7,12 +7,12 @@ A Model Context Protocol (MCP) server that provides AI image generation and edit
 ## 🚀 One-Line Install for Claude Code
 
 ```bash
-npx nano-banana-mcp install --key YOUR_GEMINI_API_KEY
+npx nano-banana-pro-mcp install --key YOUR_GEMINI_API_KEY
 ```
 
 That's it! Restart Claude Code and start generating images.
 
-**Uninstall:** `npx nano-banana-mcp uninstall`
+**Uninstall:** `npx nano-banana-pro-mcp uninstall`
 
 <a href="https://glama.ai/mcp/servers/@ConechoAI/Nano-Banana-MCP">
   <img width="380" height="200" src="https://glama.ai/mcp/servers/@ConechoAI/Nano-Banana-MCP/badge" alt="Nano-Banana-MCP MCP server" />
@@ -48,9 +48,9 @@ Add this to your Claude Code MCP settings:
 ```json
 {
   "mcpServers": {
-    "nano-banana": {
+    "nano-banana-pro": {
       "command": "npx",
-      "args": ["nano-banana-mcp"],
+      "args": ["-y", "nano-banana-pro-mcp"],
       "env": {
         "GEMINI_API_KEY": "your-gemini-api-key-here"
       }
@@ -63,9 +63,9 @@ Add this to your Claude Code MCP settings:
 ```json
 {
   "mcpServers": {
-    "nano-banana": {
+    "nano-banana-pro": {
       "command": "npx",
-      "args": ["nano-banana-mcp"]
+      "args": ["-y", "nano-banana-pro-mcp"]
     }
   }
 }
@@ -93,9 +93,9 @@ Add to your Cursor MCP configuration:
 **Option A: With environment variable (Recommended)**
 ```json
 {
-  "nano-banana": {
+  "nano-banana-pro": {
     "command": "npx",
-    "args": ["nano-banana-mcp"],
+    "args": ["-y", "nano-banana-pro-mcp"],
     "env": {
       "GEMINI_API_KEY": "your-gemini-api-key-here"
     }
@@ -106,9 +106,9 @@ Add to your Cursor MCP configuration:
 **Option B: Without environment variable**
 ```json
 {
-  "nano-banana": {
+  "nano-banana-pro": {
     "command": "npx",
-    "args": ["nano-banana-mcp"]
+    "args": ["-y", "nano-banana-pro-mcp"]
   }
 }
 ```
@@ -120,16 +120,16 @@ Add to your Cursor MCP configuration:
 
 ## 🔧 For Other MCP Clients
 
-If you're using a different MCP client, you can configure nano-banana-mcp using any of these methods:
+If you're using a different MCP client, you can configure nano-banana-pro-mcp using any of these methods:
 
 ### Configuration Methods
 
 **Method A: Environment Variable in MCP Config (Recommended)**
 ```json
 {
-  "nano-banana": {
+  "nano-banana-pro": {
     "command": "npx",
-    "args": ["nano-banana-mcp"],
+    "args": ["-y", "nano-banana-pro-mcp"],
     "env": {
       "GEMINI_API_KEY": "your-gemini-api-key-here"
     }
@@ -140,12 +140,12 @@ If you're using a different MCP client, you can configure nano-banana-mcp using 
 **Method B: System Environment Variable**
 ```bash
 export GEMINI_API_KEY="your-gemini-api-key-here"
-npx nano-banana-mcp
+npx nano-banana-pro-mcp
 ```
 
 **Method C: Using the Configure Tool**
 ```bash
-npx nano-banana-mcp
+npx nano-banana-pro-mcp
 # The server will prompt you to configure when first used
 # This creates a local .nano-banana-config.json file
 ```
